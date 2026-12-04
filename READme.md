@@ -51,6 +51,10 @@ Também fazem parte da experiência React Icons e EmailJS, utilizados respectiva
 
 ## Projetos em destaque
 
+### [SynapQ](https://synapq-tel.vercel.app/)
+
+Plataforma web corporativa para infraestrutura de telecomunicações, redes e IoT industrial, com tela de inicialização animada em SVG representando topologia de rede, catálogo técnico filtrável de equipamentos com visualização ampliada (Quick-View), fichas técnicas em PDF e simulador interativo para montagem de cotação.
+
 ### [Aura Fotografia](https://aura-photography.vercel.app/)
 
 Site institucional para uma marca de fotografia, com portfólio por categorias, galerias com visualização ampliada, apresentação de serviços, layout responsivo e contato por WhatsApp.
