@@ -15,6 +15,7 @@ import auraFotografiaImage from '../images/projects/aura-fotografia.png';
 import clothestoreImage from '../images/projects/clothestore.png';
 import todqListImage from '../images/projects/todq-list.png';
 import competicoesImage from '../images/projects/competicoes.png';
+import synapqImage from '../images/projects/synapq-tel.png';
 
 export const personalInfo = {
   name: 'Pedro Henrique Oliveira Costa',
@@ -55,6 +56,21 @@ export const experiences: ExperienceItem[] = [
 
 export const projects: Project[] = [
   {
+    title: "SynapQ",
+    description: "Plataforma web corporativa para infraestrutura de telecomunicações, redes e IoT industrial. Conta com tela de inicialização animada em SVG representando topologia de rede, catálogo técnico filtrável de equipamentos com visualização ampliada (Quick-View), datasheets técnicos em PDF e simulador interativo para montagem de cotação.",
+    technologies: [
+      "React",
+      "JavaScript",
+      "Vite",
+      "Tailwind CSS",
+      "Lucide React",
+    ],
+    image: synapqImage,
+    demoUrl: "https://synapq-tel.vercel.app",
+    githubUrl: "",
+    isFeatured: true,
+  },
+  {
     title: "Aura Photography",
     description: "Site institucional para uma marca de fotografia, desenvolvido com React e JavaScript. Possui portfólio organizado por categorias, galerias com visualização ampliada de imagens, apresentação de serviços fotográficos, design responsivo e integração com WhatsApp para contato com clientes.",
     technologies: [
@@ -68,7 +84,7 @@ export const projects: Project[] = [
     image: auraFotografiaImage,
     demoUrl: "https://aura-photography.vercel.app/",
     githubUrl: "",
-    isFeatured: true,
+    isFeatured: false,
   },
   {
     title: "CLOTHESTORE",
@@ -113,13 +129,6 @@ export const projects: Project[] = [
     ],
     image: competicoesImage,
     demoUrl: "https://modulo-start-painel.vercel.app/",
-    isFeatured: false,
-  },
-  {
-    title: "Game Hub Desktop",
-    description: "Plataforma integrada de jogos de estratégia clássicos desenvolvida sob rigorosos padrões de arquitetura e Engenharia de Software. Implementa jogos como Batalha Naval e Campo Minado.",
-    technologies: ["Java", "JavaFX", "Maven"],
-    githubUrl: "https://github.com/C14-INATEL/Grupo-2-Desenvolvimento-completo",
     isFeatured: false,
   },
 ];
