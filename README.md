@@ -1,58 +1,137 @@
 <div align="center">
-  <img src="src/public/public/favicon.svg" alt="Monograma PEDRQCA" width="72" height="72" />
-  <h1>PEDRQCA® — Portfolio</h1>
-  <p><strong>Engenharia de Computação · Desenvolvimento de Software · Sistemas Embarcados</strong></p>
-  <p>Portfólio pessoal de Pedro Henrique Costa, criado para apresentar projetos, experiência, formação e stack.</p>
+  <img src="src/public/public/favicon.svg" alt="Monograma PEDRQCA" width="76" height="76" />
+  <h1>PEDRQCA® // PORTFOLIO — 2026</h1>
+  <p><strong>Personal portfolio · PT-BR / EN</strong></p>
+  <p>Portfólio de <strong>Pedro Henrique Costa</strong> — Estudante de Engenharia de Computação (Inatel) e Análise e Desenvolvimento de Sistemas (FIAP), Bolsista/Monitor no <strong>Start_Engenharias</strong> e Desenvolvedor Full-Stack.</p>
 
   <p>
-    <img alt="React" src="https://img.shields.io/badge/React-18-111111?style=flat-square&logo=react&logoColor=61DAFB" />
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-111111?style=flat-square&logo=typescript&logoColor=3178C6" />
-    <img alt="Vite" src="https://img.shields.io/badge/Vite-6-111111?style=flat-square&logo=vite&logoColor=CCFF00" />
-    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3-111111?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
+    <a href="https://www.pedrqca.dev/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-7E3BED?style=for-the-badge&logo=vercel&logoColor=F0F0F0" /></a>
+    <a href="https://www.linkedin.com/in/pedrqca/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=CBFF34" /></a>
+    <a href="https://github.com/pedrqca"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=F0F0F0" /></a>
+    <a href="mailto:phcosta@gec.inatel.br"><img alt="E-mail" src="https://img.shields.io/badge/E--MAIL-CBFF34?style=for-the-badge&logo=minutemailer&logoColor=000000" /></a>
+  </p>
+
+  <p>
+    <img alt="React" src="https://img.shields.io/badge/React-18-000000?style=for-the-badge&logo=react&logoColor=CBFF34" />
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-7E3BED?style=for-the-badge&logo=typescript&logoColor=F0F0F0" />
+    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3-F0F0F0?style=for-the-badge&logo=tailwindcss&logoColor=000000" />
+    <img alt="Vite" src="https://img.shields.io/badge/Vite-6-CBFF34?style=for-the-badge&logo=vite&logoColor=000000" />
+    <img alt="Lucide React" src="https://img.shields.io/badge/Lucide_React-Icons-000000?style=for-the-badge&logo=lucide&logoColor=CBFF34" />
   </p>
 </div>
 
 ---
 
-## Sobre
+## `DESIGN SYSTEM // FEATURES`
 
-Uma experiência single-page com direção visual streetwear/editorial: fundo escuro, grid técnico, tipografia expressiva e detalhes em acid lime. O conteúdo é organizado em projetos selecionados, perfil e formação, experiência, stack e contato.
+Uma experiência single-page que combina streetwear e editorial brutalism: composição modular, grid técnico, linhas marcadas, tipografia display e navegação direta.
 
-A interface oferece alternância instantânea entre português e inglês. A preferência fica salva no navegador (`localStorage`, chave `pedrqca_lang`). Os dados-base dos projetos e do perfil ficam separados do dicionário de localização.
+| Token | Cor | Aplicação |
+|---|---|---|
+| Canvas | `#F0F0F0` | Fundo e áreas abertas |
+| Ink & Grid | `#000000` | Tipografia principal, bordas e contraste |
+| Brand Signature | `#7E3BED` | Títulos, links e CTAs |
+| Acid Highlights | `#CBFF34` | Badges, seleção e sinalização |
 
-## Recursos
+**Type system:** Archivo Black para títulos, JetBrains Mono para metadados e Inter para textos corridos.
 
+- Alternância **PT / EN** em tempo real, persistida em `localStorage` (`pedrqca_lang`).
 - Layout responsivo com navegação por âncoras.
-- Idiomas PT/EN, com persistência entre visitas.
-- Projetos com imagem, tecnologias, demonstração e link de código quando disponível.
-- Seções de perfil, educação, experiência e categorias técnicas alimentadas pelos dados do projeto.
-- Formulário de contato via EmailJS, com estados de envio, sucesso e erro.
-- Cópia do e-mail para a área de transferência.
-- Favicon SVG, PNG, ICO e Apple Touch Icon.
+- Conteúdo estruturado em `src/data/data.tsx`, separado do dicionário de traduções em `src/i18n/translations.ts`.
+- Seções de projetos, perfil/formação, experiência, stack e contato.
+- Formulário EmailJS com estados de envio, sucesso e erro; cópia do e-mail com confirmação visual.
+- Favicon em SVG, PNG, ICO e Apple Touch Icon.
 
-## Tecnologias
+> **Nota de implementação:** esta documentação registra a paleta indicada para a direção visual. Os tokens atualmente presentes em `tailwind.config.js` e `src/index.css` ainda correspondem ao tema dark (`#0A0A0A`, `#111111`, `#F5F5F5`, `#CCFF00`).
 
-React · TypeScript · Vite · Tailwind CSS · lucide-react · EmailJS Browser SDK
+---
 
-## Começar
+## `SELECTED DROPS`
+
+| # | Projeto | Descrição | Stack | Links |
+|---|---|---|---|---|
+| **01** | **SynapQ** · Featured · Case fictício | Plataforma web corporativa para telecomunicações, redes e IoT industrial, com splash screen SVG animada, catálogo técnico filtrável, Quick-View, datasheets em PDF e simulador de cotação. | React · JavaScript · Vite · Tailwind CSS · Lucide React | [Demo](https://synapq-tel.vercel.app) |
+| **02** | **Aura Photography** | Site responsivo para marca de fotografia, com portfólio por categorias, galeria ampliada e integração com WhatsApp. | React · JavaScript · Vite · Tailwind CSS · React Router | [Demo](https://aura-photography.vercel.app/) |
+| **03** | **CLOTHESTORE** | E-commerce streetwear full-stack com arquitetura client-server, API REST em Fastify e PostgreSQL com Prisma ORM. | React · TypeScript · Tailwind CSS · Fastify · Prisma · PostgreSQL | [Demo](https://clothestore-phi.vercel.app/) · [Repo](https://github.com/pedrqca/CLOTHESTORE) |
+| **04** | **ToDq List** | Gerenciador responsivo com Dark Mode, categorias customizáveis, prioridades, calendário interativo e LocalStorage. | React · TypeScript · Vite · CSS3 | [Demo](https://todq-list.vercel.app/) |
+| **05** | **Sistema de Controle e Ranking para Competições Educacionais** | Aplicação web em tempo real para desafios acadêmicos, com desempate automático por tempo/pontuação e exportação de relatórios. | React · JavaScript · Vite · CSS | [Demo](https://modulo-start-painel.vercel.app/) |
+
+---
+
+## `PROJECT TREE`
+
+```text
+portfolio-pedrqca/
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+├── tsconfig.json
+├── tsconfig.node.json
+├── vite.config.ts
+└── src/
+    ├── App.tsx
+    ├── index.css
+    ├── main.tsx
+    ├── types.ts
+    ├── vite-env.d.ts
+    ├── components/
+    │   ├── AboutSection.tsx
+    │   ├── Contact.tsx
+    │   ├── ExperienceSection.tsx
+    │   ├── Footer.tsx
+    │   ├── Header.tsx
+    │   ├── Hero.tsx
+    │   ├── ProjectCard.tsx
+    │   ├── ProjectsSection.tsx
+    │   └── StackSection.tsx
+    ├── context/
+    │   └── LanguageContext.tsx
+    ├── data/
+    │   └── data.tsx
+    ├── i18n/
+    │   └── translations.ts
+    ├── images/
+    │   └── projects/
+    │       ├── aura-fotografia.png
+    │       ├── clothestore.png
+    │       ├── competicoes.png
+    │       ├── synapq-tel.png
+    │       └── todq-list.png
+    └── public/
+        └── public/
+            ├── apple-touch-icon.png
+            ├── favicon-32x32.png
+            ├── favicon.ico
+            └── favicon.svg
+```
+
+`src/public/public` está configurado como `publicDir` no Vite; os ícones são servidos na raiz do site (`/favicon.svg`, `/favicon-32x32.png`, `/favicon.ico` e `/apple-touch-icon.png`). Os tipos do domínio ficam em `src/types.ts`.
+
+---
+
+## `LOCAL SETUP`
 
 Requer Node.js e npm.
 
 ```bash
+git clone https://github.com/pedrqca/portfolio-pedrqca.git
+cd portfolio-pedrqca
 npm install
 npm run dev
 ```
 
-Para validar a versão de produção:
+Build de produção e preview local:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Configurar o formulário
+### EmailJS
 
-O site continua utilizável sem as credenciais do EmailJS: nesse caso, o formulário informa que o envio direto não está configurado e apresenta o endereço de contato. Para habilitar o envio, crie `.env.local` na raiz do projeto e configure as variáveis abaixo com os valores da sua conta e template EmailJS:
+O formulário oferece o e-mail direto como alternativa quando o envio não está configurado. Para ativar o envio, crie `.env.local` na raiz e informe:
 
 ```dotenv
 VITE_EMAILJS_SERVICE_ID=seu_service_id
@@ -60,28 +139,10 @@ VITE_EMAILJS_TEMPLATE_ID=seu_template_id
 VITE_EMAILJS_PUBLIC_KEY=sua_public_key
 ```
 
-Reinicie o servidor Vite após alterar variáveis de ambiente. Não coloque chaves privadas ou credenciais de servidor em variáveis `VITE_*`, pois elas são incluídas no bundle do navegador.
+Reinicie o Vite após alterar as variáveis. Valores `VITE_*` são expostos no bundle do navegador; use somente a public key do EmailJS, nunca credenciais privadas de servidor.
 
-## Estrutura
+---
 
-```text
-src/
-├── components/       # Seções e componentes da interface
-├── context/          # Contexto global de idioma
-├── data/             # Conteúdo-base do portfólio
-├── i18n/             # Dicionário PT/EN
-├── images/projects/  # Imagens dos projetos
-├── public/public/    # Favicons servidos pelo Vite
-├── App.tsx
-├── index.css
-├── main.tsx
-└── types.ts
-```
-
-A pasta `src/public/public` está configurada como diretório público no `vite.config.ts`; os ícones são publicados na raiz do site (`/favicon.svg`, `/favicon-32x32.png`, `/favicon.ico` e `/apple-touch-icon.png`).
-
-## Atualizar conteúdo e traduções
-
-- Edite os dados do perfil, projetos, experiência, formação, idiomas e tecnologias em `src/data/data.tsx`.
-- Edite os textos de interface e as versões em inglês/português em `src/i18n/translations.ts`.
-- Para adicionar uma nova seção, crie o componente em `src/components/` e conecte-o em `src/App.tsx`.
+<div align="center">
+  <sub>Feito por <strong>Pedro Henrique Costa</strong> · Santa Rita do Sapucaí, MG</sub>
+</div>
