@@ -111,38 +111,6 @@ portfolio-pedrqca/
 
 ---
 
-## `LOCAL SETUP`
-
-Requer Node.js e npm.
-
-```bash
-git clone https://github.com/pedrqca/portfolio-pedrqca.git
-cd portfolio-pedrqca
-npm install
-npm run dev
-```
-
-Build de produção e preview local:
-
-```bash
-npm run build
-npm run preview
-```
-
-### EmailJS
-
-O formulário oferece o e-mail direto como alternativa quando o envio não está configurado. Para ativar o envio, crie `.env.local` na raiz e informe:
-
-```dotenv
-VITE_EMAILJS_SERVICE_ID=seu_service_id
-VITE_EMAILJS_TEMPLATE_ID=seu_template_id
-VITE_EMAILJS_PUBLIC_KEY=sua_public_key
-```
-
-Reinicie o Vite após alterar as variáveis. Valores `VITE_*` são expostos no bundle do navegador; use somente a public key do EmailJS, nunca credenciais privadas de servidor.
-
----
-
 <div align="center">
   <sub>Feito por <strong>Pedro Henrique Costa</strong> · Santa Rita do Sapucaí, MG</sub>
 </div>
