@@ -1,245 +1,49 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import {
-  FaLinkedin,
-  FaGithub,
-  FaEnvelope,
-  FaFileDownload,
-  FaArrowDown,
-} from 'react-icons/fa';
+import { ArrowDown, MapPin } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
-import { personalInfo } from '../data/portfolioData';
-import GradientWaves from './GradientWaves/GradientWaves';
+export function Hero() {
+  const { t } = useLanguage();
 
-export const Hero: React.FC = () => {
   return (
-    <section
-      id="hero"
-      className="min-h-screen flex items-center justify-center pt-16 px-4 relative overflow-hidden"
-    >
+    <section id="home" className="relative flex min-h-[720px] flex-col justify-end overflow-hidden border-b border-line pt-[132px] sm:min-h-[820px] lg:min-h-[900px]">
+      <div className="section-shell relative z-10 pb-16 pt-12 sm:pb-20">
+        <div className="reveal-up flex flex-wrap items-center gap-x-6 gap-y-3">
+          <span className="inline-flex items-center gap-2 border border-acid/50 px-3 py-2 font-mono text-[9px] tracking-normal text-acid sm:text-[10px]">
+            <span className="status-pulse h-2 w-2 rounded-full bg-acid" />
+            {t.hero.status}
+          </span>
+          <span className="font-mono text-[9px] text-muted sm:text-[10px]">PORTFOLIO / 2026</span>
+        </div>
 
-      <div className="absolute inset-0 z-0">
-        <GradientWaves
-          horizonColor="#5227FF"
-          waveColor="#FF9FFC"
-          crestColor="#FFFFFF"
-          speed={0.4}
-          amplitude={2.5}
-          waveScale={0.6}
-          waveRatio={0.9}
-          swell={35}
-          turbulence={20}
-          tilt={1.11}
-          zoom={1.0}
-          height={5.5}
-          fogDepth={15}
-          detail="medium"
-          brightness={1.0}
-          opacity={1.0}
-          mouseInteraction={true}
-          parallaxStrength={0.5}
-          grain={true}
-          grainIntensity={0.05}
-        />
+        <h1 className="reveal-up mt-10 font-display text-[54px] leading-[0.86] tracking-normal text-paper sm:mt-12 sm:text-[96px] lg:text-[144px] xl:text-[176px]">
+          <span className="block">PEDRO</span>
+          <span className="block text-acid">HENRIQUE</span>
+          <span className="block">COSTA<span className="text-acid">.</span></span>
+        </h1>
+
+        <div className="mt-9 grid gap-6 border-t border-line pt-5 sm:grid-cols-[1fr_auto] sm:items-end">
+          <div>
+            <p className="max-w-[620px] text-sm leading-6 text-muted sm:text-base">{t.personalInfo.title}</p>
+            <p className="mt-3 flex items-center gap-2 font-mono text-[9px] leading-5 text-paper sm:text-[10px]">
+              <MapPin size={13} className="shrink-0 text-acid" />
+              22°15&apos;S 45°42&apos;W — {t.personalInfo.location.toUpperCase()}
+            </p>
+          </div>
+          <a href="#projects" className="group inline-flex w-fit items-center gap-3 border border-line px-4 py-3 font-mono text-[10px] text-muted transition-colors hover:border-acid hover:text-acid">
+            {t.hero.exploreWork} <ArrowDown size={14} className="transition-transform group-hover:translate-y-1" />
+          </a>
+        </div>
       </div>
 
-      <div className="absolute inset-0 z-[1] bg-dark-bg/30 pointer-events-none" />
-
-
-      <div className="relative z-10 max-w-4xl text-center">
-
-        {/* Greeting */}
-        <motion.p
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="text-brand-purple font-mono tracking-wider text-sm md:text-base mb-3"
-        >
-          Olá, eu sou
-        </motion.p>
-
-        {/* Name */}
-        <motion.h1
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-4"
-        >
-          {personalInfo.name}
-        </motion.h1>
-
-        {/* Title */}
-        <motion.h2
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="text-xl md:text-2xl font-medium text-slate-300 mb-6 max-w-2xl mx-auto"
-        >
-          {personalInfo.title}
-        </motion.h2>
-
-        {/* Description */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="text-slate-400 max-w-2xl mx-auto text-sm md:text-base mb-8 leading-relaxed"
-        >
-          Construindo soluções com{' '}
-          <span className="text-slate-200 font-medium">
-            Java, Spring Boot, React e TypeScript
-          </span>
-          , enquanto exploro{' '}
-          <span className="text-slate-200 font-medium">
-            sistemas embarcados e integração entre hardware e software
-          </span>
-          .
-        </motion.p>
-
-
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.4 }}
-          className="flex flex-wrap justify-center gap-4"
-        >
-          {/* LinkedIn */}
-          <a
-            href={personalInfo.linkedin}
-            target="_blank"
-            rel="noreferrer"
-            className="
-              flex items-center gap-2
-              bg-dark-card/80
-              backdrop-blur-sm
-              border border-dark-border
-              px-5 py-2.5
-              rounded-lg
-              text-slate-200
-              hover:border-brand-purple
-              hover:text-brand-purple
-              transition-all
-              text-sm
-              font-medium
-            "
-          >
-            <FaLinkedin />
-            LinkedIn
-          </a>
-
-          {/* GitHub */}
-          <a
-            href={personalInfo.github}
-            target="_blank"
-            rel="noreferrer"
-            className="
-              flex items-center gap-2
-              bg-dark-card/80
-              backdrop-blur-sm
-              border border-dark-border
-              px-5 py-2.5
-              rounded-lg
-              text-slate-200
-              hover:border-brand-purple
-              hover:text-brand-purple
-              transition-all
-              text-sm
-              font-medium
-            "
-          >
-            <FaGithub />
-            GitHub
-          </a>
-
-          {/* Currículo */}
-          <a
-            href="/Curriculo - Pedro Henrique Costa - Dev .pdf"
-            download
-            className="
-              flex items-center gap-2
-              bg-dark-card/80
-              backdrop-blur-sm
-              border border-dark-border
-              px-5 py-2.5
-              rounded-lg
-              text-slate-200
-              hover:border-brand-purple
-              hover:text-brand-purple
-              transition-all
-              text-sm
-              font-medium
-            "
-          >
-            <FaFileDownload />
-            Currículo
-          </a>
-
-          {/* Contato */}
-          <a
-            href="#contact"
-            className="
-              flex items-center gap-2
-              bg-brand-purple
-              hover:bg-brand-hover
-              px-6 py-2.5
-              rounded-lg
-              text-white
-              transition-all
-              text-sm
-              font-medium
-              shadow-lg
-              shadow-brand-purple/20
-            "
-          >
-            <FaEnvelope />
-            Contato
-          </a>
-        </motion.div>
-
-
-        <motion.a
-          href="#projects"
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.7 }}
-          className="
-    inline-flex
-    items-center
-    gap-3
-    mt-12
-    px-5
-    py-2.5
-    rounded-lg
-    bg-dark-card/70
-    backdrop-blur-md
-    border
-    border-dark-border/80
-    text-sm
-    font-medium
-    text-slate-300
-    shadow-lg
-    shadow-black/10
-    hover:border-brand-purple/60
-    hover:text-white
-    hover:bg-dark-card/90
-    transition-all
-    duration-300
-    group
-  "
-        >
-          <span>Ver meus projetos</span>
-
-          <FaArrowDown
-            size={11}
-            className="
-      text-brand-purple
-      group-hover:translate-y-1
-      transition-transform
-      duration-300
-    "
-          />
-        </motion.a>
+      <div className="marquee overflow-hidden border-y border-line bg-acid py-3 text-ink">
+        <div className="marquee-track font-mono text-[11px] font-semibold sm:text-xs" aria-label={t.hero.marquee.trim()}>
+          <span className="pr-4">{t.hero.marquee.repeat(2)}</span>
+          <span className="pr-4" aria-hidden="true">{t.hero.marquee.repeat(2)}</span>
+        </div>
       </div>
+
+      <span className="pointer-events-none absolute right-[4%] top-[25%] hidden select-none font-mono text-[10px] text-muted/40 xl:block">FIG. 001 / PHC</span>
+      <span className="pointer-events-none absolute right-[8%] top-[34%] hidden h-[1px] w-20 bg-line xl:block" />
     </section>
   );
-};
+}
