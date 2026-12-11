@@ -1,11 +1,13 @@
 import { ArrowDown, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { StreetGlobe } from './StreetGlobe';
 
 export function Hero() {
   const { t } = useLanguage();
 
   return (
     <section id="home" className="relative flex min-h-[720px] flex-col justify-end overflow-hidden border-b border-line pt-[132px] sm:min-h-[820px] lg:min-h-[900px]">
+<StreetGlobe className="pointer-events-none absolute -right-[30%] top-[10%] z-0 w-[440px] opacity-30 sm:-right-[12%] sm:w-[560px] sm:opacity-50 lg:-right-[6%] lg:top-[10%] lg:w-[680px] lg:opacity-70 xl:-right-[2%] xl:w-[760px]" />
       <div className="section-shell relative z-10 pb-16 pt-12 sm:pb-20">
         <div className="reveal-up flex flex-wrap items-center gap-x-6 gap-y-3">
           <span className="inline-flex items-center gap-2 border border-acid/50 px-3 py-2 font-mono text-[9px] tracking-normal text-acid sm:text-[10px]">
