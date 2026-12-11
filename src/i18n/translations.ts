@@ -10,6 +10,9 @@ export interface TranslationDictionary {
     experience: string;
     stack: string;
     contact: string;
+    resumeDownloads: string;
+    downloadResumePt: string;
+    downloadResumeEn: string;
   };
   hero: {
     status: string;
@@ -105,6 +108,9 @@ export const translations: Record<Language, TranslationDictionary> = {
       experience: 'EXPERIÊNCIA',
       stack: 'STACK',
       contact: 'CONTATO',
+      resumeDownloads: 'Baixar currículo',
+      downloadResumePt: 'Baixar currículo em português',
+      downloadResumeEn: 'Baixar currículo em inglês',
     },
     hero: {
       status: 'STATUS: ABERTO A ESTÁGIO',
@@ -112,9 +118,9 @@ export const translations: Record<Language, TranslationDictionary> = {
       marquee: 'DESENVOLVIMENTO FULL-STACK   •   SISTEMAS EMBARCADOS   •   JAVA & SPRING BOOT   •   REACT & TYPESCRIPT   •   ',
     },
     personalInfo: {
-      title: 'Estudante de Engenharia de Computação | Desenvolvedor de Software',
+      title: 'Desenvolvedor de Software',
       location: 'Santa Rita do Sapucaí - MG',
-      bio: 'Sou estudante de Engenharia de Computação no Inatel e de Análise e Desenvolvimento de Sistemas na FIAP, com interesse em desenvolvimento de software, sistemas embarcados e na aplicação da tecnologia para resolver problemas reais.',
+      bio: 'Sou estudante de Análise e Desenvolvimento de Sistemas na FIAP, com interesse em desenvolvimento de software, sistemas embarcados e na aplicação da tecnologia para resolver problemas reais.',
       formation: 'Minha formação combina hardware e software, e meus projetos e experiências práticas têm me permitido desenvolver aplicações utilizando Java, Spring Boot, React e TypeScript, além de trabalhar com C++, Arduino, PostgreSQL e Docker.',
       lookingFor: 'Busco oportunidades de estágio em desenvolvimento de software onde possa evoluir tecnicamente, contribuir com projetos reais e transformar conhecimento em soluções eficientes.',
       activity: 'Atuei no Start_Engenharias, onde ministrava atividades de programação e sistemas embarcados para estudantes do ensino médio, experiência que fortaleceu minhas habilidades de comunicação, trabalho em equipe e resolução de problemas.',
@@ -248,6 +254,9 @@ export const translations: Record<Language, TranslationDictionary> = {
       experience: 'EXPERIENCE',
       stack: 'STACK',
       contact: 'CONTACT',
+      resumeDownloads: 'Download resumes',
+      downloadResumePt: 'Download resume in Portuguese',
+      downloadResumeEn: 'Download resume in English',
     },
     hero: {
       status: 'STATUS: OPEN TO INTERNSHIP',
@@ -255,9 +264,9 @@ export const translations: Record<Language, TranslationDictionary> = {
       marquee: 'FULL-STACK DEVELOPMENT   •   EMBEDDED SYSTEMS   •   JAVA & SPRING BOOT   •   REACT & TYPESCRIPT   •   ',
     },
     personalInfo: {
-      title: 'Computer Engineering Student | Software Developer',
+      title: 'Software Developer',
       location: 'Santa Rita do Sapucaí, MG',
-      bio: 'I am a Computer Engineering student at Inatel and a Systems Analysis and Development student at FIAP, interested in software development, embedded systems, and applying technology to solve real-world problems.',
+      bio: 'I am a Systems Analysis and Development student at FIAP, interested in software development, embedded systems, and applying technology to solve real-world problems.',
       formation: 'My background combines hardware and software. Through projects and hands-on experience, I have built applications with Java, Spring Boot, React, and TypeScript, and worked with C++, Arduino, PostgreSQL, and Docker.',
       lookingFor: 'I am seeking software development internship opportunities where I can grow technically, contribute to real-world projects, and turn knowledge into effective solutions.',
       activity: 'I worked with Start_Engenharias, teaching programming and embedded systems activities to high school students. The experience strengthened my communication, teamwork, and problem-solving skills.',

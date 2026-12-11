@@ -12,9 +12,9 @@ import synapqImage from '../images/projects/synapq-tel.png';
 
 export const personalInfo = {
   name: 'Pedro Henrique Costa',
-  title: 'Estudante de Engenharia de Computação | Desenvolvedor de Software',
+  title: 'Desenvolvedor de Software',
   location: 'Santa Rita do Sapucaí - MG',
-  bio: 'Sou estudante de Engenharia de Computação no Inatel e de Análise e Desenvolvimento de Sistemas na FIAP, com interesse em desenvolvimento de software, sistemas embarcados e na aplicação da tecnologia para resolver problemas reais.',
+  bio: 'Sou estudante de Análise e Desenvolvimento de Sistemas na FIAP, com interesse em desenvolvimento de software, sistemas embarcados e na aplicação da tecnologia para resolver problemas reais.',
   formation: 'Minha formação combina hardware e software, e meus projetos e experiências práticas têm me permitido desenvolver aplicações utilizando Java, Spring Boot, React e TypeScript, além de trabalhar com C++, Arduino, PostgreSQL e Docker.',
   lookingFor: 'Busco oportunidades de estágio em desenvolvimento de software onde possa evoluir tecnicamente, contribuir com projetos reais e transformar conhecimento em soluções eficientes.',
   activity: 'Atuei no Start_Engenharias, onde ministrava atividades de programação e sistemas embarcados para estudantes do ensino médio, experiência que fortaleceu minhas habilidades de comunicação, trabalho em equipe e resolução de problemas.',
