@@ -10,6 +10,7 @@ export interface TranslationDictionary {
     experience: string;
     stack: string;
     contact: string;
+    resumeButton: string;
     resumeDownloads: string;
     downloadResumePt: string;
     downloadResumeEn: string;
@@ -108,9 +109,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       experience: 'EXPERIÊNCIA',
       stack: 'STACK',
       contact: 'CONTATO',
-      resumeDownloads: 'Baixar currículo',
-      downloadResumePt: 'Baixar currículo em português',
-      downloadResumeEn: 'Baixar currículo em inglês',
+      resumeButton: 'BAIXAR CURRÍCULO',
+      resumeDownloads: 'Opções de download do currículo',
+      downloadResumePt: 'BAIXAR EM PORTUGUÊS',
+      downloadResumeEn: 'BAIXAR EM INGLÊS',
     },
     hero: {
       status: 'STATUS: ABERTO A ESTÁGIO',
@@ -254,9 +256,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       experience: 'EXPERIENCE',
       stack: 'STACK',
       contact: 'CONTACT',
-      resumeDownloads: 'Download resumes',
-      downloadResumePt: 'Download resume in Portuguese',
-      downloadResumeEn: 'Download resume in English',
+      resumeButton: 'DOWNLOAD CV',
+      resumeDownloads: 'Resume download options',
+      downloadResumePt: 'DOWNLOAD IN PORTUGUESE',
+      downloadResumeEn: 'DOWNLOAD IN ENGLISH',
     },
     hero: {
       status: 'STATUS: OPEN TO INTERNSHIP',

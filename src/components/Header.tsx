@@ -1,4 +1,5 @@
-import { ArrowUpRight, Download, Mail } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { ArrowUpRight, ChevronDown, Download, Mail } from 'lucide-react';
 import { personalInfo } from '../data/data';
 import { useLanguage } from '../context/LanguageContext';
 import resumeEnUrl from '../data/Resume-Pedro_Henrique_Costa.pdf';
@@ -6,12 +7,39 @@ import resumePtUrl from '../data/Currículo-Pedro_Henrique_Costa.pdf';
 
 export function Header() {
   const { lang, setLang, t } = useLanguage();
+  const [isResumeMenuOpen, setIsResumeMenuOpen] = useState(false);
+  const resumeMenuRef = useRef<HTMLDivElement>(null);
+  const resumeMenuButtonRef = useRef<HTMLButtonElement>(null);
   const navigation = [
     { number: '01', label: t.navigation.projects, href: '#projects' },
     { number: '02', label: t.navigation.about, href: '#about' },
     { number: '03', label: t.navigation.experience, href: '#experience' },
     { number: '04', label: t.navigation.stack, href: '#stack' },
   ];
+
+  useEffect(() => {
+    if (!isResumeMenuOpen) return;
+
+    function handlePointerDown(event: PointerEvent) {
+      if (event.target instanceof Node && !resumeMenuRef.current?.contains(event.target)) {
+        setIsResumeMenuOpen(false);
+      }
+    }
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === 'Escape') {
+        setIsResumeMenuOpen(false);
+        resumeMenuButtonRef.current?.focus();
+      }
+    }
+
+    document.addEventListener('pointerdown', handlePointerDown);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isResumeMenuOpen]);
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink/95 backdrop-blur-sm">
@@ -27,13 +55,44 @@ export function Header() {
           ))}
         </nav>
         <div className="flex shrink-0 items-center gap-1 sm:gap-2">
-          <div role="group" aria-label={t.navigation.resumeDownloads} className="flex items-center gap-1">
-            <a href={resumePtUrl} download="Pedro-Henrique-Costa-Curriculo.pdf" aria-label={t.navigation.downloadResumePt} title={t.navigation.downloadResumePt} className="inline-flex min-h-9 items-center gap-1 border border-acid px-1.5 font-mono text-[9px] text-acid transition-colors hover:bg-acid hover:text-ink sm:px-2">
-              <Download size={12} /> PT
-            </a>
-            <a href={resumeEnUrl} download="Pedro-Henrique-Costa-Resume.pdf" aria-label={t.navigation.downloadResumeEn} title={t.navigation.downloadResumeEn} className="inline-flex min-h-9 items-center gap-1 border border-acid px-1.5 font-mono text-[9px] text-acid transition-colors hover:bg-acid hover:text-ink sm:px-2">
-              <Download size={12} /> EN
-            </a>
+          <div ref={resumeMenuRef} className="relative">
+            <button
+              ref={resumeMenuButtonRef}
+              type="button"
+              aria-expanded={isResumeMenuOpen}
+              aria-controls="resume-download-options"
+              onClick={() => setIsResumeMenuOpen((isOpen) => !isOpen)}
+              className="inline-flex min-h-9 items-center gap-1 border border-acid px-1 font-mono text-[9px] text-acid transition-colors hover:bg-acid hover:text-ink sm:gap-2 sm:px-3 sm:text-[10px]"
+            >
+              <Download size={13} />
+              {t.navigation.resumeButton}
+              <ChevronDown size={13} className={`transition-transform ${isResumeMenuOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {isResumeMenuOpen && (
+              <div
+                id="resume-download-options"
+                role="group"
+                aria-label={t.navigation.resumeDownloads}
+                className="absolute right-0 top-full z-50 mt-2 grid min-w-52 gap-1 border border-line bg-panel p-2 shadow-xl"
+              >
+                <a
+                  href={resumeEnUrl}
+                  download="Pedro-Henrique-Costa-Resume.pdf"
+                  onClick={() => setIsResumeMenuOpen(false)}
+                  className="inline-flex min-h-10 items-center gap-2 px-3 font-mono text-[10px] text-paper transition-colors hover:bg-acid hover:text-ink"
+                >
+                  <Download size={13} /> {t.navigation.downloadResumeEn}
+                </a>
+                <a
+                  href={resumePtUrl}
+                  download="Pedro-Henrique-Costa-Curriculo.pdf"
+                  onClick={() => setIsResumeMenuOpen(false)}
+                  className="inline-flex min-h-10 items-center gap-2 px-3 font-mono text-[10px] text-paper transition-colors hover:bg-acid hover:text-ink"
+                >
+                  <Download size={13} /> {t.navigation.downloadResumePt}
+                </a>
+              </div>
+            )}
           </div>
           <div role="group" aria-label={t.navigation.languageLabel} className="flex border border-line font-mono text-[9px]">
             {(['pt', 'en'] as const).map((language) => (
@@ -48,10 +107,10 @@ export function Header() {
               </button>
             ))}
           </div>
-          <a href={`mailto:${personalInfo.email}`} aria-label={t.navigation.contact} className="inline-flex shrink-0 items-center gap-2 border border-paper px-2 py-2 font-mono text-[9px] text-paper transition-colors hover:border-acid hover:bg-acid hover:text-ink sm:px-3 sm:text-[10px]">
+          <a href={`mailto:${personalInfo.email}`} aria-label={t.navigation.contact} className="inline-flex shrink-0 items-center gap-1 border border-paper px-1 py-2 font-mono text-[9px] text-paper transition-colors hover:border-acid hover:bg-acid hover:text-ink sm:gap-2 sm:px-3 sm:text-[10px]">
             <Mail size={13} className="sm:hidden" />
             <span className="hidden sm:inline">{t.navigation.contact}</span>
-            <ArrowUpRight size={13} strokeWidth={2} />
+            <ArrowUpRight size={13} strokeWidth={2} className="hidden sm:block" />
           </a>
         </div>
       </div>
