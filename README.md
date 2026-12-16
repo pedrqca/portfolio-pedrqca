@@ -28,10 +28,12 @@ Uma experiência single-page que combina streetwear e editorial brutalism: compo
 
 | Token | Cor | Aplicação |
 |---|---|---|
-| Canvas | `#F0F0F0` | Fundo e áreas abertas |
-| Ink & Grid | `#000000` | Tipografia principal, bordas e contraste |
-| Brand Signature | `#7E3BED` | Títulos, links e CTAs |
-| Acid Highlights | `#CBFF34` | Badges, seleção e sinalização |
+| `ink` | `#0A0A0A` | Fundo principal e texto sobre o verde-limão |
+| `panel` | `#111111` | Cards e painéis |
+| `paper` | `#F5F5F5` | Tipografia principal |
+| `muted` | `#A3A3A3` | Textos secundários e metadados |
+| `acid` | `#CCFF00` | CTAs, destaques e estados de hover |
+| `line` | `#292929` | Bordas e divisórias |
 
 **Type system:** Archivo Black para títulos, JetBrains Mono para metadados e Inter para textos corridos.
 
@@ -41,8 +43,6 @@ Uma experiência single-page que combina streetwear e editorial brutalism: compo
 - Seções de projetos, perfil/formação, experiência, stack e contato.
 - Formulário EmailJS com estados de envio, sucesso e erro; cópia do e-mail com confirmação visual.
 - Favicon em SVG, PNG, ICO e Apple Touch Icon.
-
-> **Nota de implementação:** esta documentação registra a paleta indicada para a direção visual. Os tokens atualmente presentes em `tailwind.config.js` e `src/index.css` ainda correspondem ao tema dark (`#0A0A0A`, `#111111`, `#F5F5F5`, `#CCFF00`).
 
 ---
 
