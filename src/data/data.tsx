@@ -9,7 +9,7 @@ import clothestoreImage from '../images/projects/clothestore.png';
 import todqListImage from '../images/projects/todq-list.png';
 import competicoesImage from '../images/projects/competicoes.png';
 import synapqImage from '../images/projects/synapq-tel.png';
-import kovrImage from '../images/projects/kovr.png';
+import kovrImage from '../images/projects/kovr-hero.png';
 
 export const personalInfo = {
   name: 'Pedro Henrique Costa',
