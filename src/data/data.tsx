@@ -9,6 +9,7 @@ import clothestoreImage from '../images/projects/clothestore.png';
 import todqListImage from '../images/projects/todq-list.png';
 import competicoesImage from '../images/projects/competicoes.png';
 import synapqImage from '../images/projects/synapq-tel.png';
+import kovrImage from '../images/projects/kovr.png';
 
 export const personalInfo = {
   name: 'Pedro Henrique Costa',
@@ -49,6 +50,24 @@ export const experiences: ExperienceItem[] = [
 
 export const projects: Project[] = [
   {
+    title: "KOVR",
+    description: "Aplicação full-stack para registro de treinos de academia, com planos, séries e cargas, cronômetro de descanso, cálculo de volume, sequência e histórico. API REST em Java com Spring Boot, autenticação JWT e PostgreSQL, e interface web responsiva em React com temas claro e escuro.",
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Docker",
+    ],
+    image: kovrImage,
+    demoUrl: "https://kovr-train.vercel.app",
+    githubUrl: "https://github.com/pedrqca/kovr",
+    isFeatured: true,
+    isFictional: false,
+  },
+  {
     title: "SynapQ",
     description: "Plataforma web corporativa para infraestrutura de telecomunicações, redes e IoT industrial. Conta com tela de inicialização animada em SVG representando topologia de rede, catálogo técnico filtrável de equipamentos com visualização ampliada (Quick-View), datasheets técnicos em PDF e simulador interativo para montagem de cotação.",
     technologies: [
@@ -61,7 +80,7 @@ export const projects: Project[] = [
     image: synapqImage,
     demoUrl: "https://synapq-tel.vercel.app",
     githubUrl: "",
-    isFeatured: true,
+    isFeatured: false,
     isFictional: true,
   },
   {

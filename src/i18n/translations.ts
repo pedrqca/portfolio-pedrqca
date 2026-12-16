@@ -138,6 +138,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       source: 'CÓDIGO-FONTE',
       preview: 'prévia',
       entries: {
+        KOVR: {
+          title: 'KOVR',
+          description: 'Aplicação full-stack para registrar treinos de forma rápida e sem ruído: planos, séries e cargas, cronômetro de descanso, volume, sequência e histórico. API REST em Java com Spring Boot, autenticação JWT e PostgreSQL, e interface responsiva em React.',
+        },
         SynapQ: {
           title: 'SynapQ',
           description: 'Plataforma web corporativa para infraestrutura de telecomunicações, redes e IoT industrial. Inclui uma abertura animada que representa uma topologia de rede, catálogo técnico filtrável com visualização rápida de equipamentos, datasheets em PDF e simulador interativo de cotações.',
@@ -285,6 +289,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       source: 'SOURCE CODE',
       preview: 'preview',
       entries: {
+        KOVR: {
+          title: 'KOVR',
+          description: 'Full-stack workout tracker built for fast, distraction-free logging: training plans, sets and loads, rest timer, volume, streaks, and history. Java and Spring Boot REST API with JWT authentication and PostgreSQL, plus a responsive React interface.',
+        },
         SynapQ: {
           title: 'SynapQ',
           description: 'Corporate web platform for telecommunications infrastructure, networking, and industrial IoT. Features an animated network-topology intro, a filterable technical catalog with equipment quick views, PDF datasheets, and an interactive quotation builder.',
