@@ -50,11 +50,12 @@ Uma experiência single-page que combina streetwear e editorial brutalism: compo
 
 | # | Projeto | Descrição | Stack | Links |
 |---|---|---|---|---|
-| **01** | **SynapQ** · Featured · Case fictício | Plataforma web corporativa para telecomunicações, redes e IoT industrial, com splash screen SVG animada, catálogo técnico filtrável, Quick-View, datasheets em PDF e simulador de cotação. | React · JavaScript · Vite · Tailwind CSS · Lucide React | [Demo](https://synapq-tel.vercel.app) |
-| **02** | **Aura Photography** | Site responsivo para marca de fotografia, com portfólio por categorias, galeria ampliada e integração com WhatsApp. | React · JavaScript · Vite · Tailwind CSS · React Router | [Demo](https://aura-photography.vercel.app/) |
-| **03** | **CLOTHESTORE** | E-commerce streetwear full-stack com arquitetura client-server, API REST em Fastify e PostgreSQL com Prisma ORM. | React · TypeScript · Tailwind CSS · Fastify · Prisma · PostgreSQL | [Demo](https://clothestore-phi.vercel.app/) · [Repo](https://github.com/pedrqca/CLOTHESTORE) |
-| **04** | **ToDq List** | Gerenciador responsivo com Dark Mode, categorias customizáveis, prioridades, calendário interativo e LocalStorage. | React · TypeScript · Vite · CSS3 | [Demo](https://todq-list.vercel.app/) |
-| **05** | **Sistema de Controle e Ranking para Competições Educacionais** | Aplicação web em tempo real para desafios acadêmicos, com desempate automático por tempo/pontuação e exportação de relatórios. | React · JavaScript · Vite · CSS | [Demo](https://modulo-start-painel.vercel.app/) |
+| **01** | **KOVR** · Featured | Registro de treinos com planos, séries e cargas, cronômetro de descanso, volume, sequência e histórico. API REST com autenticação JWT e interface web responsiva com temas claro e escuro. | Java · Spring Boot · PostgreSQL · React · TypeScript · Tailwind CSS · Docker | [Demo](https://kovr-train.vercel.app) · [Repo](https://github.com/pedrqca/kovr) |
+| **02** | **SynapQ** · Case fictício | Plataforma web corporativa para telecomunicações, redes e IoT industrial, com splash screen SVG animada, catálogo técnico filtrável, Quick-View, datasheets em PDF e simulador de cotação. | React · JavaScript · Vite · Tailwind CSS · Lucide React | [Demo](https://synapq-tel.vercel.app) |
+| **03** | **Aura Photography** | Site responsivo para marca de fotografia, com portfólio por categorias, galeria ampliada e integração com WhatsApp. | React · JavaScript · Vite · Tailwind CSS · React Router | [Demo](https://aura-photography.vercel.app/) |
+| **04** | **CLOTHESTORE** | E-commerce streetwear full-stack com arquitetura client-server, API REST em Fastify e PostgreSQL com Prisma ORM. | React · TypeScript · Tailwind CSS · Fastify · Prisma · PostgreSQL | [Demo](https://clothestore-phi.vercel.app/) · [Repo](https://github.com/pedrqca/CLOTHESTORE) |
+| **05** | **ToDq List** | Gerenciador responsivo com Dark Mode, categorias customizáveis, prioridades, calendário interativo e LocalStorage. | React · TypeScript · Vite · CSS3 | [Demo](https://todq-list.vercel.app/) |
+| **06** | **Sistema de Controle e Ranking para Competições Educacionais** | Aplicação web em tempo real para desafios acadêmicos, com desempate automático por tempo/pontuação e exportação de relatórios. | React · JavaScript · Vite · CSS | [Demo](https://modulo-start-painel.vercel.app/) |
 
 ---
 
@@ -85,7 +86,8 @@ portfolio-pedrqca/
     │   ├── Hero.tsx
     │   ├── ProjectCard.tsx
     │   ├── ProjectsSection.tsx
-    │   └── StackSection.tsx
+    │   ├── StackSection.tsx
+    │   └── StreetGlobe.tsx
     ├── context/
     │   └── LanguageContext.tsx
     ├── data/
@@ -97,6 +99,7 @@ portfolio-pedrqca/
     │       ├── aura-fotografia.png
     │       ├── clothestore.png
     │       ├── competicoes.png
+    │       ├── kovr.png
     │       ├── synapq-tel.png
     │       └── todq-list.png
     └── public/

@@ -63,7 +63,6 @@ export const projects: Project[] = [
     ],
     image: kovrImage,
     demoUrl: "https://kovr-train.vercel.app",
-    githubUrl: "https://github.com/pedrqca/kovr",
     isFeatured: true,
     isFictional: false,
   },
